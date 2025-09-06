@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+.header {
+  background: #0070f3;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.container {
+  padding: 2rem;
+}
+
+.form input, .form button {
+  margin: 5px;
+  padding: 8px;
+}
+
+.med-list {
+  list-style: none;
+  padding: 0;
+}
+
+.med-list li {
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+}
+
+button {
+  cursor: pointer;
+}
